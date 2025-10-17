@@ -1,0 +1,21 @@
+{
+  "name": "swg_labs_playwright",
+  "version": "1.0.0",
+  "description": "Swag Labs UI Automation (Playwright + JS)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:headed": "HEADLESS=0 playwright test",
+    "prepare": "playwright install --with-deps"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "dotenv": "^16.4.5"
+  }
+}
